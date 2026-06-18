@@ -1,0 +1,25 @@
+import streamlit as st
+import random
+st.set_page_config(page_title="Stay Strong", page_icon="💪")
+st.title("💪 Stay Strong")
+st.write("You are not alone. You are brave. You deserve to heal.")
+st.divider()
+st.subheader("You Are Not Alone")
+st.info("If something bad has happened to you, your feelings - fear, shame, anger, confusion - are all completely normal. You do not have to be okay right away. What happened to you does not define who you are.")
+st.divider()
+st.subheader("Stories of Strength")
+st.warning("🌟 Priya, 15 - Chennai: A boy in my class kept sending me messages that made me uncomfortable. Finally I told my school counselor. She believed me immediately. Telling someone was the best decision I ever made.")
+st.warning("🌟 Arjun, 14 - Hyderabad: An older man kept giving me gifts and asking me to come to his house. Something felt wrong. I told my uncle and he took it seriously. I am glad I spoke up.")
+st.warning("🌟 Meera, 16 - Mumbai: Someone shared an inappropriate photo of me in a WhatsApp group. My friend convinced me to call 1098. The counselor was so calm and kind. Help is real and it works.")
+st.divider()
+st.subheader("Taking Care of Your Mind")
+st.success("Talk about it: You do not have to carry this alone. Talking to someone helps.")
+st.success("Write it out: If speaking feels hard, try writing in a journal.")
+st.success("Breathe slowly: Breathe in for 4 counts, hold for 4, breathe out for 4. Repeat 5 times.")
+st.success("Let yourself feel: Anger, sadness and fear are okay. Healing is not linear.")
+st.divider()
+st.subheader("Say This To Yourself")
+affirmations = ["I am not what happened to me.","I deserve to be safe, respected, and heard.","My feelings are valid.","I am brave for still being here.","This is not my fault.","I will heal at my own pace."]
+if st.button("Give Me a Strength Reminder", use_container_width=True):
+    st.success("✨ " + random.choice(affirmations))
+st.error("In crisis? Call iCall 9152987821 or Childline 1098")

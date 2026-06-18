@@ -1,0 +1,27 @@
+import streamlit as st
+st.set_page_config(page_title="Online Safety", page_icon="📱")
+st.title("📱 Online Safety")
+st.divider()
+st.subheader("Warning Signs Online")
+st.error("🚩 Stranger sends friend request and chats too friendly")
+st.error("🚩 Someone asks for your photos or videos")
+st.error("🚩 Online friend offers gifts or money")
+st.error("🚩 Someone asks you to keep chat secret from parents")
+st.error("🚩 Older person says they love you and wants to meet")
+st.error("🚩 Someone threatens to share your photos")
+st.divider()
+st.subheader("Platform Safety Tips")
+with st.expander("Instagram"):
+    st.write("Keep account private. Do not accept requests from strangers. Never share your location. Block anyone who sends inappropriate messages.")
+with st.expander("WhatsApp"):
+    st.write("Do not join unknown groups. Do not open links from unknown numbers. Never send personal photos to anyone.")
+with st.expander("Online Games"):
+    st.write("Never share your real name or address in games. Do not voice chat with strangers. Report players who use bad language.")
+st.divider()
+st.subheader("Your Online Safety Rules")
+st.success("Never share your address, school name or phone number online")
+st.success("Your photos are yours - never send them to anyone")
+st.success("If something online makes you uncomfortable, tell an adult")
+st.success("Block and report anyone who bothers you")
+st.success("Real friends do not pressure you online")
+st.error("Being harassed online? Call CHILDLINE 1098")
