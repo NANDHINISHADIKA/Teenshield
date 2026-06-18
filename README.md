@@ -1,4 +1,5 @@
 🛡 TeenShield
+
 Know It. Stop It. Stay Safe.
 A teen-focused safety app designed to educate, empower, and protect teenagers across India from sexual harassment — online and offline.
 
